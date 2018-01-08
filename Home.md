@@ -1,0 +1,31 @@
+Welcome to the SrcNav wiki!
+
+**Multimedia**
+IJKPlayer
+
+**AI**
+TensorFlow
+https://github.com/tensorflow/tensorflow Star 84.4K
+
+TensorFlow 是谷歌的第二代机器学习系统，按照谷歌所说，在某些基准测试中，TensorFlow 的表现比第一代的 DistBelief 快了 2 倍。TensorFlow 内建深度学习的扩展支持，任何能够用计算流图形来表达的计算，都可以使用 TensorFlow。任何基于梯度的机器学习算法都能够受益于 TensorFlow 的自动分 化（auto-differentiation）。通过灵活的 Python 接口，要在 TensorFlow 中表达想法也会很容易。
+
+Turi Create
+https://github.com/apple/turicreate Star 5.4K
+![](https://mmbiz.qpic.cn/mmbiz_png/kOTNkic5gVBHFOcoVecWWcp5X78zcmTwDPvG8Olc0DEOlhROqwicngrwUKe5Tykia0mVZrhKb9p6iakYBklNkpIbag/?wx_fmt=png&wxfrom=5&wx_lazy=1)
+
+苹果公司本月在开源项目托管平台 GitHub 上分享了 Turi Create 的框架。Turi Create 简化了定制机器学习模型的开发。你不需要成为一个机器学习专家，也可以在你的应用中添加建议、对象检测、图像分类、图像相似性或活动分类。这一框架应该会让开发者更容易构建机器学习模型。（详情：【开源推荐 30】苹果开源领域又一深造：开源机器学习框架 Turi Create）
+
+Turi Create 支持的平台
+Turi Create支持：
+● macOS 10.12+
+● Linux（使用glibc 2.12+）
+● Windows 10（通过WSL）
+
+系统要求
+Turi Create 系统要求如下：
+● Python 2.7（即将推出Python 3.5+支持）
+● x86_64架构
+
+苹果最初是在 2016 年收购了位于西雅图的 Turi 公司，当时该公司正努力推动自己的机器学习。不久之后，苹果将 Turi 转变为内部机器学习部门，致力于将技术整合到现有和未来的产品线中。尽管苹果从未证实收购 Turi 公司的交易条款，但有报道称，该公司为这笔交易支付了超过 2 亿美元。
+
+苹果向公众发布 Turi Create 的目标似乎是为了增加开发机器学习功能的开发者数量。该框架支持多种常见场景的构建，包括推荐系统、图像分类、图像相似性、对象检测等等。所有关于 Turi Create 的细节都可以在 GitHub上找到。
