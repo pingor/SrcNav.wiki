@@ -23,6 +23,8 @@ TensorFlow 是谷歌的第二代机器学习系统，按照谷歌所说，在某
 
 [Tensorflow实现卷积神经网络，用于人脸关键点识别](http://blog.csdn.net/thriving_fcl/article/details/50909109)
 
+[OpenCV人脸检测](http://blog.topspeedsnail.com/archives/10933)
+
 2. Turi Create
 https://github.com/apple/turicreate Star 5.4K
 ![](https://mmbiz.qpic.cn/mmbiz_png/kOTNkic5gVBHFOcoVecWWcp5X78zcmTwDPvG8Olc0DEOlhROqwicngrwUKe5Tykia0mVZrhKb9p6iakYBklNkpIbag/?wx_fmt=png&wxfrom=5&wx_lazy=1)
@@ -46,3 +48,18 @@ Turi Create 系统要求如下：
 
 3. scikit-learn
 https://github.com/scikit-learn/scikit-learn
+scikit-learn is a Python module for machine learning built on top of SciPy and distributed under the 3-Clause BSD license.
+
+The project was started in 2007 by David Cournapeau as a Google Summer of Code project, and since then many volunteers have contributed. See the AUTHORS.rst file for a complete list of contributors.
+
+It is currently maintained by a team of volunteers.
+
+4. 结巴分词
+https://github.com/fxsjy/jieba
+“结巴”中文分词：做最好的 Python 中文分词组件
+
+5. SnowNLP
+https://github.com/isnowfy/snownlp
+SnowNLP: Simplified Chinese Text Processing
+
+SnowNLP是一个python写的类库，可以方便的处理中文文本内容，是受到了TextBlob的启发而写的，由于现在大部分的自然语言处理库基本都是针对英文的，于是写了一个方便处理中文的类库，并且和TextBlob不同的是，这里没有用NLTK，所有的算法都是自己实现的，并且自带了一些训练好的字典。注意本程序都是处理的unicode编码，所以使用时请自行decode成unicode。
