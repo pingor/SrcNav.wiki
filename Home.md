@@ -17,9 +17,10 @@ https://github.com/tensorflow/tensorflow Star 84.4K
 
 TensorFlow 是谷歌的第二代机器学习系统，按照谷歌所说，在某些基准测试中，TensorFlow 的表现比第一代的 DistBelief 快了 2 倍。TensorFlow 内建深度学习的扩展支持，任何能够用计算流图形来表达的计算，都可以使用 TensorFlow。任何基于梯度的机器学习算法都能够受益于 TensorFlow 的自动分 化（auto-differentiation）。通过灵活的 Python 接口，要在 TensorFlow 中表达想法也会很容易。
 
-TensorFlow画画的例子：
-https://www.tensorflow.org/tutorials/image_recognition
+[TensorFlow画画的例子](https://www.tensorflow.org/tutorials/image_recognition)
+
 [基于Tensorflow的交通标志识别](https://www.jianshu.com/p/d8feaddc7bdf)
+
 [Tensorflow实现卷积神经网络，用于人脸关键点识别](http://blog.csdn.net/thriving_fcl/article/details/50909109)
 
 2. Turi Create
