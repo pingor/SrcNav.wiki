@@ -1,6 +1,6 @@
 Welcome to the SrcNav wiki!
 
-**Multimedia**
+# **Multimedia**
 
 IJKPlayer
 
@@ -32,8 +32,10 @@ Turi Create 系统要求如下：
 
 苹果向公众发布 Turi Create 的目标似乎是为了增加开发机器学习功能的开发者数量。该框架支持多种常见场景的构建，包括推荐系统、图像分类、图像相似性、对象检测等等。所有关于 Turi Create 的细节都可以在 GitHub上找到。
 
-**区块链**
+# **区块链**
 
 [区块链扫盲：区块链技术初探](http://www.8btc.com/blockchain-tech-1)
 
 [去中心化自治公司与传统公司的比较](http://www.8btc.com/dacs-vs-the-corporation)
+
+# **人工智能**
