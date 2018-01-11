@@ -25,7 +25,7 @@ TensorFlow 是谷歌的第二代机器学习系统，按照谷歌所说，在某
 
 [OpenCV人脸检测](http://blog.topspeedsnail.com/archives/10933)
 
-[基于TensorFlow的人脸识别](https://github.com/davidsandberg/facenet)
+[基于TensorFlow的facenet的实现](https://github.com/davidsandberg/facenet)
 
 [实时人脸识别](https://github.com/shanren7/real_time_face_recognition)
 
