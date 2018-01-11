@@ -25,6 +25,10 @@ TensorFlow 是谷歌的第二代机器学习系统，按照谷歌所说，在某
 
 [OpenCV人脸检测](http://blog.topspeedsnail.com/archives/10933)
 
+[基于TensorFlow的人脸识别](https://github.com/davidsandberg/facenet)
+
+[实时人脸识别](https://github.com/shanren7/real_time_face_recognition)
+
 2. Turi Create
 https://github.com/apple/turicreate Star 5.4K
 ![](https://mmbiz.qpic.cn/mmbiz_png/kOTNkic5gVBHFOcoVecWWcp5X78zcmTwDPvG8Olc0DEOlhROqwicngrwUKe5Tykia0mVZrhKb9p6iakYBklNkpIbag/?wx_fmt=png&wxfrom=5&wx_lazy=1)
