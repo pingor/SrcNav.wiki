@@ -69,6 +69,7 @@ SnowNLP: Simplified Chinese Text Processing
 SnowNLP是一个python写的类库，可以方便的处理中文文本内容，是受到了TextBlob的启发而写的，由于现在大部分的自然语言处理库基本都是针对英文的，于是写了一个方便处理中文的类库，并且和TextBlob不同的是，这里没有用NLTK，所有的算法都是自己实现的，并且自带了一些训练好的字典。注意本程序都是处理的unicode编码，所以使用时请自行decode成unicode。
 
 6. 人脸识别
+
 [人脸检测/识别的API、库和软件](http://blog.csdn.net/kexiuyi/article/details/52281117)
 
 [基础课程](http://blog.csdn.net/gitchat/article/details/78621595?utm_source=jz_blog)
