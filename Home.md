@@ -29,6 +29,9 @@ TensorFlow 是谷歌的第二代机器学习系统，按照谷歌所说，在某
 
 [实时人脸识别](https://github.com/shanren7/real_time_face_recognition)
 
+在神器Jupyter Notebook里使用TF
+[如何在Jupyter Notebook中使用Tensorflow](http://blog.csdn.net/xue_wenyuan/article/details/51545845)
+
 2. Turi Create
 https://github.com/apple/turicreate Star 5.4K
 ![](https://mmbiz.qpic.cn/mmbiz_png/kOTNkic5gVBHFOcoVecWWcp5X78zcmTwDPvG8Olc0DEOlhROqwicngrwUKe5Tykia0mVZrhKb9p6iakYBklNkpIbag/?wx_fmt=png&wxfrom=5&wx_lazy=1)
