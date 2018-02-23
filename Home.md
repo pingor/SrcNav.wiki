@@ -1,9 +1,7 @@
 Welcome to the SrcNav wiki!
 
 # **Multimedia**
-
-IJKPlayer
-
+[多媒体相关资料仓库](https://github.com/pingor/SrcNav/wiki/多媒体相关资料整理)
 
 # **区块链**
 
